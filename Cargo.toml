@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["contracts/tapflow-fee-sponsor"]
+
+[workspace.dependencies]
+soroban-sdk = "22.0.0"
